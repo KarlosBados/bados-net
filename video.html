@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Rekonstrukce VM</title>
+    <title>Rodinné VIDEO</title>
 
     <link rel="icon" type="image/png" href="/favicon.png">
     <link rel="shortcut icon" href="/favicon.ico">
@@ -14,7 +14,7 @@
 <body>
 
 <div class="box" id="loginBox">
-    <h2>Rekonstrukce VM</h2>
+    <h2>Rodinné VIDEO</h2>
 
     <input type="password" id="passwordInput" placeholder="Zadejte heslo">
     <button onclick="checkPassword()">Potvrdit</button>
@@ -24,32 +24,31 @@
 </div>
 
 <div class="box" id="content" style="display:none;">
-    <h2>Rekonstrukce VM – odkazy</h2>
+    <h2>Rodinná videa</h2>
 
     <ul class="link-list">
-
-        <li>
-            <span class="link-icon">📁</span>
-            <a href="https://drive.google.com/drive/folders/1KnofEeNvlRzVrq2MoJD71EHw_vBZ1hyX?usp=sharing" target="_blank">
-                Pracovní disk – projektová dokumentace
+        <li class="photo-link">
+            <span class="link-icon">🎬</span>
+            <a href="#" target="_blank">
+                Zatím zde nejsou žádná videa...
             </a>
         </li>
-
-        <li>
-            <span class="link-icon">📸</span>
-            <a href="https://photos.app.goo.gl/V3AU9nBqMGqcsBEj6" target="_blank">
-                Fotografie – místa potřebných oprav
-            </a>
-        </li>
-
-        <li>
-            <span class="link-icon">🖼️</span>
-            <a href="https://photos.app.goo.gl/zBKM1FTJDmgAjREG6" target="_blank">
-                Fotografie – stav před opravami
-            </a>
-        </li>
-
     </ul>
+
+    <hr>
+
+    <!-- Sem můžeš postupně přidávat roky a odkazy na videa stejně jako u fotek -->
+    <!--
+    <h3>2026</h3>
+    <ul class="link-list">
+        <li class="photo-link">
+            <span class="link-icon">🎥</span>
+            <a href="ODKAZ_NA_VIDEO" target="_blank">
+                Název videa 2026
+            </a>
+        </li>
+    </ul>
+    -->
 
     <button class="back-btn" onclick="window.location.href='/index.html'">Zpět</button>
 </div>
